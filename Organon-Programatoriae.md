@@ -1,4 +1,3 @@
-# ORGANON PROGRAMATORIAE
 ## Artefactories Datae
 	Data artifactory := Data Structures + Complex Structure + Complex Operations + Complex Control
 
