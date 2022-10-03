@@ -6,10 +6,10 @@
 	- Javascript		        ☐  15% 
 ##	Interops
 	- C:           Assembly
-	- C++:         Assembly, C, Python
+	- C++:         Assembly, C, C#, Python, Javascript
 	- C#:          Assembly, C, C++, Python, Javascript
 	- Python:      Assembly, C, C++, C#, Javascript
-	- Javascript:  Assembly, C, C++, C#, Javascript		
+	- Javascript:  Assembly, C, C++, C#, Python		
 ## Data Types
 	- Bit
 	- Byte
