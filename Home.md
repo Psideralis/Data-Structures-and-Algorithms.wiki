@@ -84,7 +84,6 @@
 	- Multiple Linked Array Grid
 #### Graphs:
 	- Binary Tree
-	- Balanced Tree
 	- Graphs
 	- Digraphs
 	- Pantographs
@@ -130,16 +129,8 @@
 ## Non-classic Algorithms
 	- Not included. Contact Psideralis for further information.
 		- Artificial Intelligence
-			- Data Mining
 			- Machine Learning
 		- Analog/Digital Signal Processing
-			- Audio/Locution
-			- Image/Video
+			- Audio/Locution/Audition
+			- Image/Video/Vision
 		- Robotics
-		- Domain Specific
-			- Antropic
-			- Technoscientific
-			- Engineering
-			- Entreprise
-			- Artistic
-			- Cultural
