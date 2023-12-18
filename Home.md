@@ -1,15 +1,6 @@
 ## Languages
     - C			        ☐  45%
 	- C++				☐  45%
-	- C#				☐  25%
-	- Python			☐  25%
-	- Javascript		        ☐  15% 
-##	Interops
-	- C:           Assembly
-	- C++:         Assembly, C, C#, Python, Javascript
-	- C#:          Assembly, C, C++, Python, Javascript
-	- Python:      Assembly, C, C++, C#, Javascript
-	- Javascript:  Assembly, C, C++, C#, Python		
 ## Data Types
 	- Bit
 	- Byte
@@ -88,16 +79,6 @@
 	- Digraphs
 	- Pantographs
 
-## Netstructures
-- Structures that operate natively with the network. Not included. Contact Psideralis for further information.
-	- Uses Psideralis Math Utilities & Binary Toolkit.
-## Cryptostructures
-- Structures that operate natively with security standards. Not included. Contact Psideralis for further information.
-	- Uses Psideralis Math Utilities & Binary Toolkit.
-## Netcryptostructures
-- Structures that operate natively with network and security standards. Not included. Contact Psideralis for further information.
-	- Uses Psideralis Math Utilities & Binary Toolkit.
-
 ## Classic Algorithms
 ### Non-mutative
 #### Search
@@ -125,12 +106,3 @@
 	- General/Local Indexed/Random combination
 	- General/Local Indexed/Random ordered list
 	- General/Local Indexed/Random permutation
-
-## Non-classic Algorithms
-	- Not included. Contact Psideralis for further information.
-		- Artificial Intelligence
-			- Machine Learning
-		- Analog/Digital Signal Processing
-			- Audio/Locution/Audition
-			- Image/Video/Vision
-		- Robotics
